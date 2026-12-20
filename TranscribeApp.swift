@@ -22,7 +22,7 @@ let FFMPEG_URL = URL(string: "https://github.com/eugeneware/ffmpeg-static/releas
 let DENO_URL   = URL(string: "https://github.com/denoland/deno/releases/download/v2.9.5/deno-aarch64-apple-darwin.zip")!
 
 // Where the in-app "Support" button sends people (same link as the website + README).
-let DONATE_URL = URL(string: "https://donate.stripe.com/14AdR8fWj0ts8CUeoGd3i00")!
+let DONATE_URL = URL(string: "https://donate.stripe.com/cNi28q5hFcca2ewdkCd3i03")!
 
 let SUPPORTED: Set<String> = ["m4a","mp3","wav","aiff","aif","caf","flac","mp4","mov",
                               "m4v","aac","3gp","amr","au","ogg","oga","opus","webm"]

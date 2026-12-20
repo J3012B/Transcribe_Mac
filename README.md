@@ -4,14 +4,14 @@ A self-contained macOS app that transcribes audio and video files **locally** on
 
 Built with SwiftUI and [whisper.cpp](https://github.com/ggerganov/whisper.cpp) (CoreML + Metal accelerated), bundled inside the `.app`.
 
-**[⬇ Download for macOS](https://github.com/J3012B/Transcribe_Mac/releases/latest/download/Transcribe.dmg)** · [Website](https://transcribe.heliconsolutions.net/) · [♥ Donate](https://donate.stripe.com/14AdR8fWj0ts8CUeoGd3i00)
+**[⬇ Download for macOS](https://github.com/J3012B/Transcribe_Mac/releases/latest/download/Transcribe.dmg)** · [Website](https://transcribe.heliconsolutions.net/) · [♥ Donate](https://donate.stripe.com/cNi28q5hFcca2ewdkCd3i03)
 
 ![Transcribe: drop zone and history on the left, a meeting transcript on the right](site/screenshots/app.png)
 
 ## Support
 
 Transcribe is free and open source, with no ads, accounts or tracking. If it saves
-you time, consider **[making a small donation](https://donate.stripe.com/14AdR8fWj0ts8CUeoGd3i00)**. It helps keep
+you time, consider **[making a small donation](https://donate.stripe.com/cNi28q5hFcca2ewdkCd3i03)**. It helps keep
 the app maintained. Thank you!
 
 ## Features
